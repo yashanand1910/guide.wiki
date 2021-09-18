@@ -40,4 +40,7 @@ module.exports = {
 };
 ```
 
-2. npm install <package-name> --save-dev`
+2. Install `ts-jest` as a dev dependency
+```bash
+npm install ts-jest --save-dev
+```
