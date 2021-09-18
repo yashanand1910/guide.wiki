@@ -7,8 +7,6 @@ Personally, I find the following to be the deciding factors in why I choose Angu
 * Great tooling
 * Higher scalability than any other framework
 
-This is a guide to setup the foundation for an angular application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/home).
-
 # Tools
 * CI/CD setup using [GitHub Actions](https://github.com/features/actions)
 * Unit testing using [Jest](https://github.com/facebook/jest)
