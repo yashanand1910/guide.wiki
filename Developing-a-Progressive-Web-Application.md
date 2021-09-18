@@ -1,5 +1,5 @@
 ## Introduction
-This is a guide to setup the foundation for a progressive web application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/home).
+This is a guide to setup the foundation for a progressive web application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/).
 
 ### Why Angular?
 Personally, I find the following to be the deciding factors in why I choose Angular as a framework
