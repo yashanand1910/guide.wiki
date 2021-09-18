@@ -1,13 +1,14 @@
+## Introduction
 This is a guide to setup the foundation for a progressive web application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/home).
 
-# Why Angular?
+### Why Angular?
 Personally, I find the following to be the deciding factors in why I choose Angular as a framework
 * Speed of development
 * Opinionated and proven practices
 * Great tooling
 * Higher scalability than any other framework
 
-# Tools
+## Tools
 * CI/CD setup using [GitHub Actions](https://github.com/features/actions)
 * Unit testing using [Jest](https://github.com/facebook/jest)
 * E2E testing using [Puppeteer](https://github.com/puppeteer/puppeteer)
