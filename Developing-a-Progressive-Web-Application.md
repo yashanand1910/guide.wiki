@@ -22,9 +22,21 @@ Personally, I find the following to be the deciding factors in why I choose Angu
 * [Optional] Database, backend & more using [AngularFire](https://github.com/angular/angularfire) and its integration with [NgRx](https://github.com/ngrx/platform)
 * [Optional] [WebStorm](https://www.jetbrains.com/webstorm/) environment setup
 
+## Generate App
+Install [ngX-Rocket](https://ngx-rocket.github.io/)
+```bash
+npm install -g generator-ngx-rocket
+```
+Generate the app
+```bash
+ngx new
+```
+_When asked, select configuration only as per the application's needs. Try not to select extra boilerplate code that you may never use._
+
 ## Preliminary Refactoring
 ### Fix `jest.config.js`
-1. Make sure jest auto generates module paths from `tsconfig.json`. Check my PR [generator-ngx-rocket/#610](https://github.com/ngx-rocket/generator-ngx-rocket/pull/610). Replace the `moduleNameMapper` key in `module.exports` of `jest.config.js` with the one shown below and also add the require imports at the top of the file. Make sure the path to your `tsconfig.json` is correct.
+1. To make sure jest auto generates module paths from `tsconfig.json`, replace the `moduleNameMapper` key in `module.exports` of `jest.config.js` with the one shown below and also add the require imports at the top of the file. Make sure the path to your `tsconfig.json` is correct.  
+_Check my PR [generator-ngx-rocket/#610](https://github.com/ngx-rocket/generator-ngx-rocket/pull/610)_
 
 ```typescript
 // https://github.com/thymikee/jest-preset-angular#brief-explanation-of-config
@@ -44,3 +56,6 @@ module.exports = {
 ```bash
 npm install ts-jest --save-dev
 ```
+
+### Configure Prettier as an ESLint Rule
+This makes sure prettier issues are treated as linting errors/warnings
