@@ -1,5 +1,5 @@
 ## Introduction
-This is a guide to setup the foundation for a progressive web application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/).
+This is a comprehensive guide to setup the foundation for a progressive web application. For now, it is based on boilerplate generated using [ngX-Rocket](https://ngx-rocket.github.io/). This guide not only covers development but also setting up a convenient CI/CD workflow, error reporting, analytics etc.
 
 ![Angular ngX-Rocket](https://cdn-images-1.medium.com/fit/t/1600/480/1*QgP_pACLW9I6_kniCPdHAw.jpeg)
 
