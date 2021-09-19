@@ -14,7 +14,7 @@ Personally, I find the following to be the deciding factors in why I choose Angu
 * CI/CD setup using [GitHub Actions](https://github.com/features/actions)
 * Unit testing using [Jest](https://github.com/facebook/jest)
 * E2E testing using [Puppeteer](https://github.com/puppeteer/puppeteer)
-* Code linting and formatting using [ESLint](https://github.com/eslint/eslint) & [Prettier](https://github.com/prettier/prettier)
+* Code linting and formatting using [ESLint](https://github.com/eslint/eslint), [Prettier](https://github.com/prettier/prettier) & [Stylelint](Stylelint)
 * Commit linting using [commitlint](https://github.com/conventional-changelog/commitlint)
 * Semantic versioning & changelogs using [Standard Version](https://github.com/conventional-changelog/standard-version)
 * [npm scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts) for convenience (package.json)
@@ -35,8 +35,12 @@ _When asked, select configuration only as per the application's needs. Try not t
 
 ## Preliminary Refactoring
 ### Fix `jest.config.js`
-1. To make sure jest auto generates module paths from `tsconfig.json`, replace the `moduleNameMapper` key in `module.exports` of `jest.config.js` with the one shown below and also add the require imports at the top of the file. Make sure the path to your `tsconfig.json` is correct.  
 _Check my PR [generator-ngx-rocket/#610](https://github.com/ngx-rocket/generator-ngx-rocket/pull/610)_
+1. Install `ts-jest` as a dev dependency
+```bash
+npm install ts-jest --save-dev
+```
+2. To make sure jest auto generates module paths from `tsconfig.json`, replace the `moduleNameMapper` key in `module.exports` of `jest.config.js` with the one shown below and also add the require imports at the top of the file. Make sure the path to your `tsconfig.json` is correct.  
 
 ```typescript
 // https://github.com/thymikee/jest-preset-angular#brief-explanation-of-config
@@ -52,10 +56,43 @@ module.exports = {
 };
 ```
 
-2. Install `ts-jest` as a dev dependency
-```bash
-npm install ts-jest --save-dev
-```
-
 ### Configure Prettier as an ESLint Rule
-This makes sure prettier issues are treated as linting errors/warnings
+_I personally prefer this as it makes prettier issues detectable as linting errors/warnings._
+1. Referring to the [recommended configuration](https://github.com/prettier/eslint-plugin-prettier#recommended-configuration) in the official readme; first, install `eslint-config-prettier` as a dev dependency
+```bash
+npm install --save-dev eslint-config-prettier
+```
+2. Then you need to add `plugin:prettier/recommended` as the last extension in your `.eslintrc`
+```json
+{
+  "extends": ["plugin:prettier/recommended"]
+}
+```
+3. Create a new file `.prettierrc` if not already present in the root directory and set the following rules
+```json
+{ 
+  "singleQuote": true,
+  "cursorOffset": -1,
+  "trailingComma": "none",
+  "overrides": [
+    {
+      "files": "*.less",
+      "options": {
+        "singleQuote": false
+      }
+    },
+    {
+      "files": "*.component.html",
+      "options": {
+        "parser": "angular"
+      }
+    },
+    {
+      "files": "*.html",
+      "options": {
+        "parser": "html"
+      }
+    }
+  ]
+}
+```
