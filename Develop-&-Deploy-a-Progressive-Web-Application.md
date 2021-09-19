@@ -68,7 +68,7 @@ npm install --save-dev eslint-config-prettier
   "extends": ["plugin:prettier/recommended"]
 }
 ```
-3. Create a new file `.prettierrc` if not already present in the root directory and set the following rules
+3. Create a new file `.prettierrc` if not already present in the root directory and set the following rules. Make sure you set the correct extension for the CSS preprocessor (if any) for your app, if it's not `*.scss`
 ```json
 { 
   "singleQuote": true,
@@ -76,7 +76,7 @@ npm install --save-dev eslint-config-prettier
   "trailingComma": "none",
   "overrides": [
     {
-      "files": "*.less",
+      "files": "*.scss",
       "options": {
         "singleQuote": false
       }
@@ -96,3 +96,4 @@ npm install --save-dev eslint-config-prettier
   ]
 }
 ```
+4. Remove the Prettier configuration from `package.json` (if present) as we want to use `.prettierrc` instead
