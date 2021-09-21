@@ -37,7 +37,7 @@ ngx new
 _When asked, select configuration only as per the application's needs. Try not to select extra boilerplate code that you may never use._
 
 ## 2.2 Preliminary Refactoring
-### 2.2.1 Fix `jest.config.js`
+### 2.2.1 Refactor `jest.config.js`
 _Check my PR [generator-ngx-rocket/#610](https://github.com/ngx-rocket/generator-ngx-rocket/pull/610)_
 1. Install `ts-jest` as a dev dependency
 ```bash
