@@ -100,7 +100,7 @@ npm install --save-dev eslint-plugin-prettier eslint-config-prettier
   ]
 }
 ```
-4. Remove the Prettier configuration from `package.json` (if present) as we want to use `.prettierrc` instead
+4. Remove the Prettier configuration from `package.json` (if present) as we want to use `.prettierrc` instead.
 
 ### 2.2.3 Configure Prettier as a Stylelint Rule
 1. Referring to the [recommended configuration](https://github.com/prettier/stylelint-prettier#recommended-configuration) in the official readme
@@ -131,5 +131,5 @@ npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 
 ### 2.2.5 Configure hosting
 _We will be using [Firebase Hosting](https://firebase.google.com/docs/hosting) as it allows for greater flexibility in constructing a suitable CI/CD pipeline compared to GitHub pages._
-1. Create a project on [Firebase](https://console.firebase.google.com/)
+1. Create a project on [Firebase](https://console.firebase.google.com/).
 2. Run `firebase init` and complete the questionnaire. If you're a small team/individual developer, the setup may help you configure some simple CI/CD workflows. Alternatively, if you're a bigger team, you might want to [configure a more robust & accommodating workflow](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-CI-CD-Patterns).
