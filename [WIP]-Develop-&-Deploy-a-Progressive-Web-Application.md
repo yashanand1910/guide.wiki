@@ -12,12 +12,13 @@ Personally, I find the following to be the deciding factors in why I choose Angu
 
 ## 1.2 Tools
 * CI/CD setup using [GitHub Actions](https://github.com/features/actions)
+* Hosting using [Firebase Hosting](https://firebase.google.com/docs/hosting)
 * Unit testing using [Jest](https://github.com/facebook/jest)
 * E2E testing using [Puppeteer](https://github.com/puppeteer/puppeteer)
 * Code linting and formatting using [ESLint](https://github.com/eslint/eslint), [Prettier](https://github.com/prettier/prettier) & [Stylelint](Stylelint)
 * Commit linting using [commitlint](https://github.com/conventional-changelog/commitlint)
 * Semantic versioning & changelogs using [Standard Version](https://github.com/conventional-changelog/standard-version)
-* [npm scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts) for convenience (package.json)
+* [npm scripts](https://docs.npmjs.com/cli/v7/using-npm/scripts) for productivity (package.json)
 * [Optional] State management using [NgRx](https://github.com/ngrx/platform)
 * [Optional] Database, backend & more using [AngularFire](https://github.com/angular/angularfire) and its integration with [NgRx](https://github.com/ngrx/platform)
 * [Optional] [WebStorm](https://www.jetbrains.com/webstorm/) environment setup
@@ -127,3 +128,8 @@ echo "module.exports = {extends: ['@commitlint/config-conventional']}" > commitl
 ```bash
 npx husky add .husky/commit-msg 'npx --no-install commitlint --edit "$1"'
 ```
+
+### 2.2.5 Configure hosting
+_We will be using [Firebase Hosting](https://firebase.google.com/docs/hosting) as it allows for greater flexibility in constructing a suitable CI/CD pipeline compared to GitHub pages._
+1. Create a project on [Firebase](https://console.firebase.google.com/)
+2. Run `firebase init` and complete the questionnaire. If you're a small team/individual developer, the setup may help you configure some simple CI/CD workflows. Alternatively, if you're a bigger team, you might want to [configure a more robust & accommodating workflow](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-CI-CD-Patterns).
