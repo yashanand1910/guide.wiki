@@ -5,4 +5,5 @@ Why should you trust this guide? As I have developed real applications over the 
 
 ## Chapters
 * [WIP] [Developing a Progressive Web Application](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-Develop-&-Deploy-a-Progressive-Web-Application)
+* [WIP] [CI/CD Patterns](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-CI-CD-Patterns)
 * More coming soon...
