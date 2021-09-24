@@ -8,6 +8,6 @@ As I have developed real applications over the years, spanning web, mobile and t
 
 ## Chapters
 * [WIP] [Developing a Progressive Web Application](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-Develop-&-Deploy-a-Progressive-Web-Application)
-* [WIP] [CI/CD Patterns](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-CI-CD-Patterns)
+* [WIP] [CI/CD Patterns for Beginners](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-CI-CD-Patterns-for-Beginners)
 * [WIP] [Using NgRx with Firebase Coherently](https://github.com/yashanand1910/guide/wiki/%5BWIP%5D-Using-NgRx-with-Firebase-Coherently)
 * More coming soon...
