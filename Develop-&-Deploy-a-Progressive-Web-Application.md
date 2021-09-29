@@ -43,7 +43,7 @@ _When asked, select configuration only as per the application's needs (also make
 ```bash
 npx jest --setupFilesAfterEnv='jest-preset-angular/setup-jest' '<rootDir>/src/setup-jest.ts'
 ```
-You can use the above CLI command, if you are configuring tests to be run in an IDE, for e.g. _WebStorm_, as it is more interactive.
+You can use the above CLI command, if you are configuring tests to be run in an IDE, for e.g. _WebStorm_, as it is more interactive; while `ng test` will still be functional if you're using it elsewhere, for e.g. in the CI.
 
 ## 2.2 Preliminary Refactoring
 ### 2.2.1 Refactor `jest.config.js`
