@@ -125,6 +125,14 @@ npm install -D stylelint-prettier
   "stylelint-prettier/recommended"
 ]
 ```
+3. Install `postcss-scss`
+```bash
+npm install -D postcss-scss
+```
+4. Replace the `lint` script in `package.json` with the following
+```json
+"lint": "ng lint && stylelint \"src/**/*.scss\" --custom-syntax postcss-scss",
+```
 
 ### 2.2.5 Configure commit linting
 _We will be setting up git hooks using [husky](https://github.com/typicode/husky) which comes installed with the boilerplate._
